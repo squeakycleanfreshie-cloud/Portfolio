@@ -132,6 +132,50 @@
         object-position: top;
       }
 
+      .film {
+        padding: 40px 60px 80px 60px;
+        background: #1a0a2e;
+      }
+
+      .film-content {
+        display: flex;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .film-text {
+        flex: 1;
+      }
+
+      .film-text h2 {
+        font-family: 'Press Start 2P', monospace;
+        font-size: 24px;
+        line-height: 1.5;
+        color: #a8d8f0;
+        margin-bottom: 30px;
+      }
+
+      .film-text p {
+        font-family: 'Press Start 2P', monospace;
+        font-size: 11px;
+        color: #a8d8f0;
+        line-height: 2;
+      }
+
+      .film-video {
+        flex: 1.6;
+        width: 100%;
+        display: block;
+        background: #000;
+        border: 3px solid #4a6741;
+      }
+
+      @media (max-width: 800px) {
+        .film-content {
+          flex-direction: column;
+        }
+      }
+
       #record {
         position: fixed;
         bottom: 30px;
@@ -359,6 +403,16 @@
         <img src="createpad.png" alt="Createpad"/>
         <p>Createpad</p>
       </a>
+    </div>
+  </section>
+
+  <section class="film" id="film">
+    <div class="film-content">
+      <div class="film-text">
+        <h2>Animated Short Film Project</h2>
+        <p>A short animated film I wrote, designed and animated from start to finish.</p>
+      </div>
+      <video class="film-video" src="video.mp4" controls playsinline preload="metadata"></video>
     </div>
   </section>
 
